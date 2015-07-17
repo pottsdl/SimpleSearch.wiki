@@ -18,3 +18,7 @@ And originally I tracked all my work on the project in a local [Git](https://git
 Additionally, to get a feel for the work, and frequency of check-ins, I used the tool [gitstats](http://gitstats.sourceforge.net/) to plot out my workflow and get an idea of the number of commits, etc.
 
 I'm sharing in the hopes that it gives others an idea of what all aspects there can be to a software project beyond **_just writing code_**.  And hopefully to give at least a basic idea, and working example, of using these tools.
+
+
+Examples of the output from these tools, for this project are at this project's
+[GitHub Project Page](http://pottsdl.github.io/SimpleSearch)
