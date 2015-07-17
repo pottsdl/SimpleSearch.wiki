@@ -7,6 +7,8 @@ I took this to cover performing things like, memory check analysis, unit testing
 For this I used either open source, or at least widely available tools on Linux systems.
 
 * Memory Check is using [Valgrind](http://valgrind.org/).
+* Static analysis checks using [cppcheck](http://cppcheck.sourceforge.net/).
+* Code documentation via comments using [Doxygen](http://www.doxygen.org/).
 * Unit Testing is using the [Unity C-based unit testing framework](http://www.throwtheswitch.org/unity).
 * SLOC is using the [sloccount](http://www.dwheeler.com/sloccount/) tool.
 * And Code Coverage is using the built-in 'gcc' coverage tracking option, with open source '[lcov](http://ltp.sourceforge.net/coverage/lcov.php)' project which generates nice HTML output and reports from the coverage data.
