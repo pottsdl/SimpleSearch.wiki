@@ -1,4 +1,4 @@
-Welcome to the SimpleSearch wiki!
+Welcome to the SimpleSearch wiki!  ![Build Status](https://travis-ci.org/pottsdl/SimpleSearch.svg?branch=master)
 
 I composed this work when asked to write a simple file indexing utility program the way I would expect a professionally written program.
 
